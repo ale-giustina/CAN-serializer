@@ -9,7 +9,7 @@ To connect to the can line a 1848943 1803329 PHOENIX CONNECTORS connector pair h
 A sample .ioc has been provided for the CUBEMX configuration.
 
 <p align="center">
-  <img src="media/can-serializer-demo.gif" width="320" alt="CAN Serializer board with its activity LEDs flashing">
+  <img src="media/can-serializer-demo.gif" width="600" alt="CAN Serializer board with its activity LEDs flashing">
   <br>
   <em>Activity LEDs flashing as CAN frames pass through the board</em>
 </p>
